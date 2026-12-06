@@ -38,6 +38,7 @@
     "next-seo": "^6.0.0",
     "next-sitemap": "^4.0.7",
     "nextjs-google-analytics": "^2.3.3",
+    "node-forge": "^1.4.4",
     "pigeon-maps": "^0.21.3",
     "prismjs": "^1.25.0",
     "react": "^18.2.0",
